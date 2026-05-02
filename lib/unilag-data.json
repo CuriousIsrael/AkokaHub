@@ -1,0 +1,403 @@
+{
+  "foodVendors": [
+    {
+      "id": "fv_001",
+      "name": "Mama Iya Canteen",
+      "location": "Senate Building Complex",
+      "coordinates": { "lat": 6.5024, "lng": 3.1485 },
+      "specialties": ["Jollof rice", "Pepper rice", "Moin moin", "Beans"],
+      "priceRange": "₦500-1200",
+      "rating": 4.8,
+      "hours": "7am-8pm",
+      "phone": "08012345678"
+    },
+    {
+      "id": "fv_002",
+      "name": "Campus Chops",
+      "location": "Engineering Faculty Gate",
+      "coordinates": { "lat": 6.5031, "lng": 3.1492 },
+      "specialties": ["Sharwama", "Suya", "Grilled chicken", "Rice plates"],
+      "priceRange": "₦800-1500",
+      "rating": 4.6,
+      "hours": "9am-9pm",
+      "phone": "08098765432"
+    },
+    {
+      "id": "fv_003",
+      "name": "Baba's Food Joint",
+      "location": "Medical School Vicinity",
+      "coordinates": { "lat": 6.5042, "lng": 3.1505 },
+      "specialties": ["Akamu", "Egusi soup", "Okra soup", "Bread"],
+      "priceRange": "₦400-900",
+      "rating": 4.5,
+      "hours": "6am-7pm",
+      "phone": "08056789012"
+    },
+    {
+      "id": "fv_004",
+      "name": "Quick Bites Express",
+      "location": "Student Center",
+      "coordinates": { "lat": 6.5015, "lng": 3.1475 },
+      "specialties": ["Sandwiches", "Noodles", "Beans on toast", "Burgers"],
+      "priceRange": "₦350-800",
+      "rating": 4.3,
+      "hours": "8am-6pm",
+      "phone": "08167890123"
+    },
+    {
+      "id": "fv_005",
+      "name": "Suya Palace",
+      "location": "Gate Area",
+      "coordinates": { "lat": 6.5008, "lng": 3.1468 },
+      "specialties": ["Beef suya", "Chicken suya", "Peppersoup", "Grilled fish"],
+      "priceRange": "₦600-1300",
+      "rating": 4.7,
+      "hours": "4pm-11pm",
+      "phone": "08234567890"
+    },
+    {
+      "id": "fv_006",
+      "name": "Naija Kitchen",
+      "location": "Arts Building",
+      "coordinates": { "lat": 6.5035, "lng": 3.1498 },
+      "specialties": ["Amala", "Ewedu", "Gbegiri", "Spinach"],
+      "priceRange": "₦450-1000",
+      "rating": 4.4,
+      "hours": "7am-7pm",
+      "phone": "08345678901"
+    },
+    {
+      "id": "fv_007",
+      "name": "Fruity Café",
+      "location": "Science Complex",
+      "coordinates": { "lat": 6.5045, "lng": 3.1510 },
+      "specialties": ["Fresh fruits", "Smoothies", "Juices", "Salads"],
+      "priceRange": "₦300-700",
+      "rating": 4.6,
+      "hours": "8am-6pm",
+      "phone": "08456789012"
+    }
+  ],
+  "transport": [
+    {
+      "id": "tp_001",
+      "name": "UNILAG Main Car Park",
+      "location": "Main Gate Entrance",
+      "type": "Staff & Student Parking",
+      "costPerTrip": null,
+      "dailyRate": "₦500-1000",
+      "description": "Large capacity parking facility with 24-hour security",
+      "capacity": "5000+ spots"
+    },
+    {
+      "id": "tp_002",
+      "name": "Senate Building Car Park",
+      "location": "Senate Complex",
+      "type": "Central Parking",
+      "costPerTrip": null,
+      "dailyRate": "₦400",
+      "description": "Convenient central location, good for short stays",
+      "capacity": "2000+ spots"
+    },
+    {
+      "id": "tp_003",
+      "name": "Lekki-Ajah Shuttle",
+      "location": "Multiple campus stops",
+      "type": "Inter-campus shuttle",
+      "costPerTrip": "₦200",
+      "description": "Connects campus to residential areas (Lekki, Ajah, Ikoyi)",
+      "schedule": "Every 30 minutes 7am-7pm"
+    },
+    {
+      "id": "tp_004",
+      "name": "Campus-Bariga BRT Route",
+      "location": "Main gate to Bariga",
+      "type": "Public transport link",
+      "costPerTrip": "₦100-150",
+      "description": "Direct BRT connection from campus to Bariga/Lekki corridor",
+      "schedule": "Hourly service"
+    },
+    {
+      "id": "tp_005",
+      "name": "Okada Network",
+      "location": "All campus areas",
+      "type": "Motorcycle taxi",
+      "costPerTrip": "₦100-300",
+      "description": "Quick movement within campus and nearby areas",
+      "availability": "24/7"
+    },
+    {
+      "id": "tp_006",
+      "name": "Campus Taxi Stand",
+      "location": "Student Center",
+      "type": "Shared taxi",
+      "costPerTrip": "₦200-500",
+      "description": "Shared taxis to popular destinations (Victoria Island, Ikoyi, Ajah)",
+      "schedule": "Throughout the day"
+    }
+  ],
+  "academicResources": [
+    {
+      "id": "ar_001",
+      "name": "Khan Academy",
+      "type": "Free Online Learning",
+      "url": "https://www.khanacademy.org",
+      "cost": "Free",
+      "description": "Comprehensive video lessons covering STEM, humanities, test prep. Perfect for self-paced learning"
+    },
+    {
+      "id": "ar_002",
+      "name": "OpenStax",
+      "type": "Free Textbooks",
+      "url": "https://openstax.org",
+      "cost": "Free",
+      "description": "Free, peer-reviewed textbooks for various university courses"
+    },
+    {
+      "id": "ar_003",
+      "name": "Coursera",
+      "type": "Online Courses (Some free)",
+      "url": "https://www.coursera.org",
+      "cost": "Free with premium option",
+      "description": "University-level courses from top institutions, audit for free"
+    },
+    {
+      "id": "ar_004",
+      "name": "UNILAG Library Portal",
+      "type": "Digital Library",
+      "url": "https://www.unilag.edu.ng/library",
+      "cost": "Free (UNILAG students)",
+      "description": "Access to e-books, journals, research databases (on-campus)"
+    },
+    {
+      "id": "ar_005",
+      "name": "Edraw Mind Map",
+      "type": "Study Tools",
+      "url": "https://www.edrawsoft.com/mindmap",
+      "cost": "Free trial",
+      "description": "Create mind maps, flowcharts for better study organization"
+    },
+    {
+      "id": "ar_006",
+      "name": "Google Scholar",
+      "type": "Research Database",
+      "url": "https://scholar.google.com",
+      "cost": "Free",
+      "description": "Access to academic papers and research articles"
+    },
+    {
+      "id": "ar_007",
+      "name": "Anki",
+      "type": "Flashcard App",
+      "url": "https://apps.ankiweb.net",
+      "cost": "Free",
+      "description": "Spaced repetition flashcards for effective memorization"
+    },
+    {
+      "id": "ar_008",
+      "name": "Studocu",
+      "type": "Study Notes",
+      "url": "https://www.studocu.com",
+      "cost": "Free with premium option",
+      "description": "Shared study notes, summaries, and past exam papers"
+    }
+  ],
+  "scholarships": [
+    {
+      "id": "sch_001",
+      "name": "Google Africa Scholarship",
+      "description": "Full scholarship for African students pursuing computer science and related fields",
+      "sponsor": "Google",
+      "deadline": "2026-06-30",
+      "prize": "₦5,000,000+",
+      "eligibility": "Nigerian students, strong academic record, interest in tech",
+      "link": "https://www.google.com/scholarships"
+    },
+    {
+      "id": "sch_002",
+      "name": "Mastercard Foundation Scholars Program",
+      "description": "Supports talented students from disadvantaged backgrounds",
+      "sponsor": "Mastercard Foundation",
+      "deadline": "2026-05-31",
+      "prize": "Full tuition + living allowance",
+      "eligibility": "Nigerian youth, demonstrated leadership",
+      "link": "https://www.mastercardfdn.org"
+    },
+    {
+      "id": "sch_003",
+      "name": "UNILAG Merit Scholarship",
+      "description": "Internal UNILAG award for excellent academic performance",
+      "sponsor": "University of Lagos",
+      "deadline": "2026-08-31",
+      "prize": "₦500,000 - ₦2,000,000",
+      "eligibility": "UNILAG students with GPA 3.5+",
+      "link": "https://www.unilag.edu.ng/scholarships"
+    },
+    {
+      "id": "sch_004",
+      "name": "Access Bank Scholarship",
+      "description": "Support for bright students in financial need",
+      "sponsor": "Access Bank Nigeria",
+      "deadline": "2026-07-15",
+      "prize": "₦1,000,000+",
+      "eligibility": "Nigerian students, financial need demonstrated",
+      "link": "https://www.accessbankplc.com"
+    },
+    {
+      "id": "sch_005",
+      "name": "Bright Scholar Initiative",
+      "description": "Annual scholarship for undergraduates excelling in STEM",
+      "sponsor": "Multiple Tech Companies",
+      "deadline": "2026-06-15",
+      "prize": "₦2,000,000 + internship",
+      "eligibility": "STEM students, GPA 3.0+",
+      "link": "https://www.brightscholar.org"
+    }
+  ],
+  "sideHustles": [
+    {
+      "id": "sh_001",
+      "title": "Online Tutoring",
+      "description": "Teach other students in subjects you excel in via WhatsApp, Zoom, or in-person",
+      "platform": "Independent/Tutor.com/Chegg",
+      "requirements": "Subject expertise, communication skills",
+      "averageEarning": "₦50,000-150,000",
+      "timeCommitment": "5-15 hours/week",
+      "difficulty": "Low"
+    },
+    {
+      "id": "sh_002",
+      "title": "Content Creation (TikTok/Instagram)",
+      "description": "Create educational, entertainment, or lifestyle content and earn from views/sponsorships",
+      "platform": "TikTok, Instagram, YouTube Shorts",
+      "requirements": "Smartphone, consistency, engaging content",
+      "averageEarning": "₦20,000-500,000",
+      "timeCommitment": "10-20 hours/week",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "sh_003",
+      "title": "Freelance Writing",
+      "description": "Write articles, blog posts, assignments for online platforms",
+      "platform": "Fiverr, Upwork, Medium",
+      "requirements": "Good writing skills, English proficiency",
+      "averageEarning": "₦30,000-200,000",
+      "timeCommitment": "8-20 hours/week",
+      "difficulty": "Low"
+    },
+    {
+      "id": "sh_004",
+      "title": "Virtual Assistant",
+      "description": "Assist entrepreneurs with email management, scheduling, data entry",
+      "platform": "Upwork, Fancy Hands, Virtual Assistant Jobs",
+      "requirements": "Organizational skills, attention to detail",
+      "averageEarning": "₦40,000-180,000",
+      "timeCommitment": "10-25 hours/week",
+      "difficulty": "Low"
+    },
+    {
+      "id": "sh_005",
+      "title": "Graphics Design",
+      "description": "Design logos, flyers, social media posts for small businesses",
+      "platform": "Fiverr, 99designs, Behance",
+      "requirements": "Design software knowledge (Canva, Photoshop)",
+      "averageEarning": "₦50,000-300,000",
+      "timeCommitment": "10-20 hours/week",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "sh_006",
+      "title": "Data Entry",
+      "description": "Enter data for companies, transcribe audio to text",
+      "platform": "Upwork, Appen, Clickworker",
+      "requirements": "Typing skills, accuracy",
+      "averageEarning": "₦20,000-80,000",
+      "timeCommitment": "5-15 hours/week",
+      "difficulty": "Very Low"
+    },
+    {
+      "id": "sh_007",
+      "title": "Social Media Management",
+      "description": "Manage social media accounts for small businesses, create content calendars",
+      "platform": "Local businesses, Upwork",
+      "requirements": "Social media knowledge, content creation",
+      "averageEarning": "₦100,000-400,000",
+      "timeCommitment": "10-20 hours/week",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "sh_008",
+      "title": "Programming/Web Development",
+      "description": "Build websites, apps, or provide coding solutions",
+      "platform": "Upwork, Fiverr, Local clients",
+      "requirements": "Coding skills (Python, JavaScript, PHP, etc.)",
+      "averageEarning": "₦100,000-1,000,000",
+      "timeCommitment": "Flexible",
+      "difficulty": "High"
+    }
+  ],
+  "travelOpportunities": [
+    {
+      "id": "to_001",
+      "program": "Erasmus+ Student Exchange",
+      "description": "Study in European universities for 1-2 semesters",
+      "destination": "Various European countries (Germany, Netherlands, Spain)",
+      "provider": "European Union",
+      "deadline": "2026-04-30",
+      "benefits": "Tuition covered + monthly stipend (€800-1100), travel allowance",
+      "eligibility": "Current UNILAG student, 2.0+ GPA"
+    },
+    {
+      "id": "to_002",
+      "program": "DAAD Scholarship (German Academic Exchange)",
+      "description": "Master's degree or research opportunities in Germany",
+      "destination": "Germany",
+      "provider": "DAAD/German Government",
+      "deadline": "2026-10-31",
+      "benefits": "Full tuition + monthly allowance (€861), health insurance",
+      "eligibility": "Bachelor's graduate, strong academics, English/German proficiency"
+    },
+    {
+      "id": "to_003",
+      "program": "Indomie Master's Scholarship",
+      "description": "Postgraduate studies support for Nigerian graduates",
+      "destination": "UK, US, Canada, Australia",
+      "provider": "Indomie/Nestlé",
+      "deadline": "2026-06-15",
+      "benefits": "Partial tuition + living stipend, mentorship",
+      "eligibility": "Nigerian graduate with 2.2+ degree"
+    },
+    {
+      "id": "to_004",
+      "program": "Commonwealth Scholarship",
+      "description": "Master's degrees in Commonwealth countries",
+      "destination": "UK, Canada, Australia, New Zealand",
+      "provider": "UK Foreign Office",
+      "deadline": "2026-10-01",
+      "benefits": "Full tuition + monthly stipend, travel",
+      "eligibility": "Nigerian citizen, strong academic record"
+    },
+    {
+      "id": "to_005",
+      "program": "Chevening Scholarship",
+      "description": "Master's studies in UK universities",
+      "destination": "United Kingdom",
+      "provider": "UK Foreign Office",
+      "deadline": "2026-11-03",
+      "benefits": "Full tuition + living expenses + travel",
+      "eligibility": "Nigerian, 3+ years work experience ideal"
+    },
+    {
+      "id": "to_006",
+      "program": "University of Lagos-Study Abroad Program",
+      "description": "Partner universities for exchange programs",
+      "destination": "US, Canada, Australia",
+      "provider": "UNILAG International Office",
+      "deadline": "2026-08-31",
+      "benefits": "Reduced tuition (partner agreement), credits transfer",
+      "eligibility": "UNILAG student, minimum 2.5 GPA"
+    }
+  ],
+  "lastUpdated": "2026-05-02",
+  "updateFrequency": "Daily (scholarships), Weekly (food vendors), Real-time (transport)"
+}
